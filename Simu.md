@@ -5,4 +5,4 @@ Chaque scrim comporte 5 équipe dont la puissance est altérée aléatoirement a
 Chaque partie est simulé via une part d'aléatoire: les équipes feront des points en fonctions de leur puissance qui se trouve modifié pour chaque partie avec un facteur de plus ou moins 2,5% (avec un maximum de 100 de puissance).
 
 Le nombre total de scrim est indiqué en bas de programme, et la sélection des équipes est faite par la fonction roll.
-Il est possible d'utiliser la fonction elo de [DB_Methods](https://github.com/orionewton/SoT-Ranked-Arena/wiki/DB_Methods.py)
+Il est possible d'utiliser la fonction elo de [DB_Methods](https://github.com/orionewton/SoT-Ranked-Arena/wiki/DB_Methods)
