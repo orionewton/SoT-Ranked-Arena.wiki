@@ -18,5 +18,5 @@ Fonction de l'option 1 du menu (lancer un scrim)
 Fonction de l'option 5 du menu (réinitialiser la base de données)
 
 - elo:
-Algorithme de calcul du elo, LA "**formule**".
+Algorithme de calcul du elo, "**LA formule**".
 C'est ici qu'est utilisée la variable exp des équipes permettant d'établir une cote en fonction des écarts de Elo avec les autres équipes.
